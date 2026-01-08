@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" class="has-bb-banner bb-type-top">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue.js Amsterdam 2024 Banner</title>
+  <style>
+
+        /* Base CSS */
+        #bb-banner {
+  height: 72px;
+  text-decoration: none;
+  color: white;
+  padding-right: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  overflow: hidden;
+  line-height: 1.25;
+  background: var(--bb-gradient);
+  direction: ltr !important;
+}
+
+#bb-banner .bb-logo {
+  width: 30px;
+  height: 19px;
+  left: 16px;
+  position: absolute;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-image: var(--bb-logo-mobile);
+}
+
+#bb-banner .bb-close {
+  font-family: sans-serif;
+  color: white;
+  position: absolute;
+  top: 29px;
+  right: 8px;
+  line-height: 0;
+  font-size: 24px;
+  padding: 5px;
+  height: 20px;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#bb-banner .bb-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+#bb-banner .bb-background {
+  background-image: var(--bb-bg-mobile);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+#bb-banner .bb-core {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+  flex-direction: column;
+}
+
+#bb-banner .bb-core .bb-slogan {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  order: 1;
+}
+
+#bb-banner .bb-core .bb-title-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2px;
+}
+
+#bb-banner .bb-core .bb-extended {
+  display: none;
+}
+
+#bb-banner .bb-core .bb-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #00dc82;
+}
+
+#bb-banner .bb-core .bb-subtitle {
+  color: #FFF;
+  font-size: 12px;
+}
+
+#bb-banner .bb-core .bb-button-wrapper {
+  order: 2;
+}
+
+#bb-banner .bb-core .bb-button-wrapper .bb-button {
+  border-radius: 6px;
+  font-weight: bold;
+  color: #000;
+  background: white;
+  font-size: 14px;
+  padding: 14px 8px;
+  white-space: nowrap;
+}
+
+#bb-banner .bb-core .bb-countdown-wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 6px;
+  order: 3;
+}
+
+#bb-banner .bb-core .bb-countdown-wrapper .bb-countdown-footer {
+  order: 1;
+}
+
+#bb-banner .bb-core .bb-countdown {
+  align-items: center;
+  line-height: 1;
+  display: flex;
+  font-weight: bold;
+  font-size: 12px;
+  color: #00dc82;
+  order: 2;
+}
+
+#bb-banner .bb-core .bb-countdown .bb-countdown-item {
+  display: flex;
+  align-items: center;
+}
+
+#bb-banner .bb-core .bb-countdown .bb-countdown-item .bb-countdown-part > div {
+  display: inline;
+}
+
+#bb-banner .bb-core .bb-countdown .bb-countdown-item:last-child .bb-countdown-colon {
+  display: none;
+}
+
+#bb-banner .bb-core .bb-countdown .bb-countdown-item .bb-countdown-part .bb-countdown-text .bb-countdown-text-initial~span {
+  display: none;
+}
+
+#bb-banner .bb-core .bb-countdown .has-days {
+  display: flex;
+  justify-content: center;
+}
+
+#bb-banner .bb-core .bb-countdown .no-days {
+  display: flex;
+  justify-content: center;
+}
+
+
+@media screen and (max-width: 768px) {
+  #bb-banner {
+    padding-right: 0px !important;
+  }
+}
+
+@media (min-width: 768px) {
+
+  #bb-banner .bb-close {
+    right: 12px;
+    padding: 5px;
+    height: 20px;
+    width: 20px;
+  }
+
+  #bb-banner .bb-core {
+    gap: 12px;
+    flex-direction: row;
+  }
+
+  #bb-banner .bb-background {
+    background-image: var(--bb-bg-tablet);
+  }
+
+  #bb-banner .bb-logo {
+    background-image: var(--bb-logo-tablet);
+  }
+
+  #bb-banner .bb-core .bb-title {
+    font-size: 18px;
+  }
+
+  #bb-banner .bb-core .bb-subtitle {
+    font-size: 16px;
+  }
+
+  #bb-banner .bb-core .bb-button-wrapper {
+    display: block;
+  }
+
+  #bb-banner .bb-core .bb-button-wrapper .bb-button {
+    font-size: 18px;
+  }
+
+  #bb-banner .bb-core .bb-countdown-wrapper {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (min-width: 1280px) {
+  #bb-banner .bb-core .bb-title-container {
+    gap: 4px;
+  }
+  
+  #bb-banner .bb-logo {
+    width: 152px;
+    left: 24px;
+    background-image: var(--bb-logo-desktop);
+  }
+
+  #bb-banner .bb-core .bb-slogan {
+    gap: 4px;
+  }
+
+  #bb-banner .bb-background {
+    background-image: var(--bb-bg-desktop);
+  }
+
+  #bb-banner .bb-core {
+    gap: 32px;
+  }
+
+  #bb-banner .bb-core .bb-countdown-wrapper {
+    flex-direction: column-reverse;
+  }
+
+
+}
+
+@media screen and (min-width: 1440px) {
+  #bb-banner .bb-core .bb-countdown-container .bb-countdown .has-days {
+    width: 140px;
+    min-width: 140px;
+    max-width: 140px;
+  }
+  #bb-banner .bb-core .bb-countdown-container .bb-countdown .no-days {
+    width: 140px;
+    min-width: 140px;
+    max-width: 140px;
+  }
+}
+
+html.has-bb-banner.bb-banner-hidden #bb-banner {
+  display: none;
+}
+
+/*
+BANNER TYPES
+*********************************************************/
+
+/* Banner rendered in container element */
+
+html.has-bb-banner #bb-banner-container #bb-banner, html.has-bb-banner #bb-banner-video #bb-banner {
+  position: relative;
+}
+
+html.has-bb-banner #bb-banner-container #bb-banner .bb-close {
+/*  display: none;*/
+}
+
+/* Banner Fixed Top */
+
+html.has-bb-banner.bb-type-top {
+  margin-top: 72px;
+}
+
+html.has-bb-banner.bb-type-top.bb-banner-hidden {
+  margin-top: 0;
+}
+
+html.has-bb-banner.bb-type-top #bb-banner {
+  position: fixed;
+  top: 0;
+  z-index: 60;
+  left: 0;
+  right: 0;
+}
+
+/* Banner Fixed Bottom */
+
+html.has-bb-banner.bb-type-bottom #bb-banner {
+  position: fixed;
+  bottom: 10px;
+  z-index: 60;
+  left: 10px;
+  right: 10px;
+}
+
+        
+        /* Affiliate CSS */
+        
+/* bb-affiliate-ANGUNI.css */
+/* ANGUNI */
+
+#bb-banner {
+  z-index: 1000 !important;
+}
+
+
+
+/* bb-affiliate-nuxt.css */
+/* Nuxt Website */
+
+html.has-bb-banner.nuxtjs_org .d-header,
+html.has-bb-banner.nuxtjs_org .d-header-home {
+  top: 72px;
+}
+
+html.has-bb-banner.nuxtjs_org .top-header {
+  top: calc(var(--header-height) + 72px);
+}
+
+/* Nuxt 3 Website */
+
+html.has-bb-banner.v3_nuxtjs_org header {
+  top: 72px;
+}
+
+html.has-bb-banner.v3_nuxtjs_org .top-header {
+  top: calc(var(--header-height) + 72px);
+}
+
+@media (min-width: 1024px) {
+  html.has-bb-banner.v3_nuxtjs_org .lg\\:top-header {
+    top: calc(var(--header-height) + 72px);
+  }
+}
+/* bb-affiliate-pinia.css */
+
+/* Vue Router and Pinia */
+
+html.has-bb-banner .theme,
+html.has-bb-banner .theme .nav-bar,
+html.has-bb-banner .theme .sidebar,
+html.has-bb-banner .theme .page {
+  margin-top: 72px;
+}
+
+/* Vite Press */
+
+html.has-bb-banner {
+  scroll-padding-top: 134px;
+  overflow: auto;
+}
+
+html.has-bb-banner .VPSidebar,
+html.has-bb-banner .VPDoc.has-sidebar.has-aside .aside-container {
+  top: 72px;
+}
+
+@media (min-width: 960px) {
+  html.has-bb-banner .VPNav {
+    top: 72px;
+  }
+}
+
+/* bb-affiliate-vuejs.css */
+
+/* Vue Js Org Vite Press */
+
+html.has-bb-banner {
+  scroll-padding-top: 134px;
+  overflow: auto;
+}
+
+
+#bb-banner {
+  height: 48px !important;
+}
+
+#bb-banner .bb-close{
+  top: 15px !important;
+}
+
+html.has-bb-banner.bb-type-top {
+  margin-top: 48px;
+}
+
+html.has-bb-banner .VPSidebar,
+html.has-bb-banner .VPContentDoc.has-sidebar.has-aside .aside-container {
+  top: 127px;
+}
+
+@media (min-width: 960px) {
+  html.has-bb-banner .VPNav {
+    top: 48px;
+  }
+}
+
+/* bb-affiliate-vuerouter.css */
+
+/* Vue Router and Pinia */
+
+html.has-bb-banner .theme,
+html.has-bb-banner .theme .nav-bar,
+html.has-bb-banner .theme .sidebar,
+html.has-bb-banner .theme .page {
+  margin-top: 72px;
+}
+
+/* Vite Press */
+
+html.has-bb-banner {
+  scroll-padding-top: 134px;
+  overflow: auto;
+}
+
+html.has-bb-banner .VPSidebar,
+html.has-bb-banner .VPDoc.has-sidebar.has-aside .aside-container {
+  top: 72px;
+}
+
+@media (min-width: 960px) {
+  html.has-bb-banner .VPNav {
+    top: 72px;
+  }
+}
+
+/* bb-affiliate-vueschool.css */
+
+/* Vue School */
+
+html.has-bb-banner .vs-searcher {
+  top: 72px !important;
+}
+
+@media screen and (max-width: 1280px) {
+  html.has-bb-banner .vs-bar-menu {
+  margin-top: 72px !important;
+}
+}
+/* bb-affiliate-vueschool_premium.css */
+/* Vue School Premium */
+
+html.has-bb-banner .vs-searcher {
+  top: 72px !important;
+}
+
+@media screen and (max-width: 1280px) {
+  html.has-bb-banner .vs-bar-menu {
+  margin-top: 72px !important;
+}
+}
+
+
+/* bb-affiliate-vuetify.css */
+
+/* Vuetify */
+
+html.has-bb-banner #app-bar {
+  margin-top: 72px !important;
+}
+
+@media (min-width: 768px) {
+  html.has-bb-banner #app-bar {
+  margin-top: 144px !important;
+  }
+
+  html.has-bb-banner #default-toc,
+  html.has-bb-banner #default-drawer,
+  html.has-bb-banner .v-system-bar.v-system-bar--fixed {
+    margin-top: 72px !important;
+  }
+}
+/* bb-affiliate-vueuse.css */
+/* Vue Use */
+
+        
+        /* Campaign CSS: bb-campaign-affiliates-seb-urgent-vuejs */
+        /* Vue School */
+
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs {
+    background: #0B0C15;
+    font-family: 'Rubik', sans-serif;
+    height: 48px;
+}
+
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs:hover .bb-core .bb-button-wrapper .bb-button {
+    background: white;
+    color: var(--Background, #0B0C15);
+    transition: background-color 0.5s, color 0.5s; 
+  }
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-logo {
+    width: 110px;
+    height: 24px;
+    background-image: url('https://staging.vueschool.io/images/banners/assets/BLACKFRIDAY/vs-logo.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    margin-right: 60px;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core {
+    gap: 40px;
+
+}
+
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-prelude {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    text-transform: uppercase;
+    color: var(--White, #FFF);
+    text-align: center;
+ 
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-interlude {
+    width: 150px;
+    height: 24px;
+    background-image: url('https://staging-assets.bitterbrains.com/images/banners/assets/BLACKFRIDAY/bonus-items-seb-2025.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-prelude span {
+    background: linear-gradient(90deg, #FF4E6E 0%, #E43EFF 43.39%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan {
+    gap: 40px;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-title {
+    color: var(--White, var(--White, #FFF));
+    text-align: center;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-title span {
+    color: var(--Pink, var(--White, #FF4E6E));
+    font-weight: 700;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-subtitle {
+    color: var(--White, var(--White, #FFF));
+text-align: center;
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-addendum {
+    color: var(--White, var(--White, #FFF));
+    text-align: center;
+    font-size: 9px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container {
+    order: 3;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+    color: var(--White, var(--White, #FFF));
+    text-align: center;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown {
+    display: flex;
+    padding: 6px 14px;
+    align-items: center;
+    border-radius: 4px;
+background: rgba(255, 78, 110, 0.20);
+color: var(--White, var(--White, #FFF));
+text-align: center;
+font-size: 16px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+letter-spacing: 1.6px;
+}
+
+#bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-button-wrapper .bb-button {
+    display: flex;
+    height: 32px;
+    padding: 0px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--White, #FFF);
+text-align: center;
+font-size: 12px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+border-radius: 50px;
+border: 2px solid #FF1A7A;
+background: rgba(255, 26, 122, 0.40);
+}
+
+@media screen and (max-width: 1600px)  {
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-title-container {
+    max-width: 215px;
+
+}
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+        display: none;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-prelude {
+    max-width: 165px;
+    }
+}
+
+
+@media screen and (max-width: 1440px) {
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core,  #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan {
+        gap: 20px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-prelude {
+        max-width: 178px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-logo {
+        width: 30px;
+        height: 25px;
+        background-image: url('https:\/\/vueschool.io\/images\/banners\/assets\/WINTER24\/mark.svg');
+        margin-right: 60px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-interlude {
+        display: none;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-addendum {
+        max-width: 50px;
+        text-align: center;
+    }
+
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown {
+        color: var(--White, var(--White, #FFF));
+text-align: center;
+font-size: 10px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: 1px;
+text-transform: uppercase;
+padding: 0px;
+background-color: transparent;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core {
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+        margin-left: 0px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-logo {
+        position: absolute;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan {
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-prelude {
+        font-size: 11px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+text-transform: uppercase;
+max-width: max-content;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-title-container {
+        max-width: fit-content;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-slogan .bb-title-container .bb-title {
+        font-size: 11px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-addendum {
+        max-width: fit-content;
+        text-align: center;
+        font-size: 8px;
+        display: none;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        flex-direction: row;
+        gap: 2px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+        font-size: 9px;
+    }
+
+    #bb-banner.bb-campaign-affiliates-seb-urgent-vuejs .bb-core .bb-button-wrapper .bb-button {
+        display: none;
+    }
+
+}
+
+    
+</style>
+</head>
+
+<body>
+  <div id="bb-banner-container" class="card" style="display: none;">
+    <a id="bb-banner" target="_blank" href="#" class="bb-campaign-vs-test">
+      <div class="bb-background"></div>
+      <div class="bb-logo"></div>
+      <div class="bb-side-image"></div>
+      <div class="bb-core">
+        <div class="bb-slogan">
+          <div id="banner-prelude" class="bb-prelude"></div>
+          <div class="bb-title-container">
+            <div id="banner-title" class="bb-title"></div>
+            <div id="banner-subtitle" class="bb-subtitle"></div>
+          </div>
+          <div id="banner-interlude" class="bb-interlude"></div>
+        </div>
+        <div id="banner-cta-wrapper" class="bb-button-wrapper">
+          <div id="banner-cta" class="bb-button"></div>
+        </div>
+        <div class="bb-countdown-container">
+          <div id="banner-addendum" class="bb-addendum"></div>
+          <div id="banner-countdown-wrapper" class="bb-countdown-wrapper">
+            <div id="banner-countdown-footer" class="bb-countdown-footer"></div>
+            <div class="bb-countdown">
+              <!-- Days -->
+              <div id="countdown-days-item" class="bb-countdown-item">
+                <div class="bb-countdown-part">
+                  <div id="countdown-days" class="bb-countdown-number">00</div>
+                  <div class="bb-countdown-text">
+                    <span class="bb-countdown-text-initial">d</span>
+                    <span class="bb-countdown-text-rest">ays</span>
+                  </div>
+                </div>
+                <div class="bb-countdown-colon">:</div>
+              </div>
+
+              <div class="bb-countdown-item">
+                <div class="bb-countdown-part">
+                  <div id="countdown-hours" class="bb-countdown-number">00</div>
+                  <div class="bb-countdown-text">
+                    <span class="bb-countdown-text-initial">h</span>
+                    <span class="bb-countdown-text-rest">ours</span>
+                  </div>
+                </div>
+                <div class="bb-countdown-colon">:</div>
+              </div>
+
+              <div class="bb-countdown-item">
+                <div class="bb-countdown-part">
+                  <div id="countdown-minutes" class="bb-countdown-number">00</div>
+                  <div class="bb-countdown-text">
+                    <span class="bb-countdown-text-initial">m</span>
+                    <span class="bb-countdown-text-rest">inutes</span>
+                  </div>
+                </div>
+                <div class="bb-countdown-colon">:</div>
+              </div>
+
+              <div class="bb-countdown-item">
+                <div class="bb-countdown-part">
+                  <div id="countdown-seconds" class="bb-countdown-number">00</div>
+                  <div class="bb-countdown-text">
+                    <span class="bb-countdown-text-initial">s</span>
+                    <span class="bb-countdown-text-rest">econds</span>
+                  </div>
+                </div>
+                <div class="bb-countdown-colon">:</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <script>
+    const bannerData = {
+      id: "VS-VUEJSAMSTERDAM2024",
+      ends: "2026-02-29T22:59:59.000000Z",
+      affiliates: ["vueschool"],
+      cta: "Reserve Your Spot",
+      link: "https://vueschool.io/sales/vuejsamsterdam24",
+      title: "Unlimited access to Vue.js Developer Certification training",
+      assets: "VUEJSNATION24",
+      classes: ["bb-campaign-affiliates-seb-urgent-vuejs"],
+      addendum: null,
+      static: "VUEJSAMSTERDAM24",
+      prelude: "<span>FREE</span> WEEKEND",
+      interlude: null,
+      subtitle: "All theory, coding challenges, quizzes + mock exam!",
+      showCountdown: true,
+      showDaysAsHours: true,
+      countdownFooter: "Ends in",
+      countdownEnd: "2026-12-31T23:59:59Z"
+    };
+
+    function renderBanner() {
+      const container = document.getElementById('bb-banner-container');
+      if (bannerData) {
+        container.style.display = 'block';
+
+        // Classes
+        const bannerEl = document.getElementById('bb-banner');
+        if (bannerData.classes && bannerData.classes.length > 0) {
+          bannerEl.className = bannerData.classes.join(' ');
+        }
+
+        // Link
+        const linkEl = document.getElementById('bb-banner');
+        linkEl.href = `${bannerData.link}?utm_source=vuejsforge&utm_medium=website&utm_campaign=affiliate&utm_content=inline_banner&banner_type=inline&friend=`;
+
+        // Text Content
+        setTextOrHide('banner-prelude', bannerData.prelude, true);
+        setTextOrHide('banner-title', bannerData.title, true);
+        setTextOrHide('banner-subtitle', bannerData.subtitle, true);
+        setTextOrHide('banner-interlude', bannerData.interlude, true);
+        setTextOrHide('banner-addendum', bannerData.addendum);
+        setTextOrHide('banner-countdown-footer', bannerData.countdownFooter);
+
+        // CTA
+        if (bannerData.cta) {
+          document.getElementById('banner-cta').textContent = bannerData.cta;
+        } else {
+          document.getElementById('banner-cta-wrapper').style.display = 'none';
+        }
+
+        // Countdown Visibility
+        if (!bannerData.showCountdown) {
+          document.getElementById('banner-countdown-wrapper').style.display = 'none';
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+      }
+    }
+
+    function setTextOrHide(id, content, isHtml = false) {
+      const el = document.getElementById(id);
+      if (content) {
+        if (isHtml) {
+          el.innerHTML = content;
+        } else {
+          el.textContent = content;
+        }
+      } else {
+        el.style.display = 'none';
+      }
+    }
+
+    function updateCountdown() {
+      if (!bannerData || !bannerData.countdownEnd) return;
+
+      const end = new Date(bannerData.countdownEnd);
+      const now = new Date();
+      let diff = Math.max(0, end - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      diff -= days * (1000 * 60 * 60 * 24);
+
+      const hours = Math.floor(diff / (1000 * 60 * 60));
+      diff -= hours * (1000 * 60 * 60);
+
+      const minutes = Math.floor(diff / (1000 * 60));
+      diff -= minutes * (1000 * 60);
+
+      const seconds = Math.floor(diff / 1000);
+
+      document.getElementById('countdown-days').textContent = days.toString().padStart(2, '0');
+      document.getElementById('countdown-hours').textContent = hours.toString().padStart(2, '0');
+      document.getElementById('countdown-minutes').textContent = minutes.toString().padStart(2, '0');
+      document.getElementById('countdown-seconds').textContent = seconds.toString().padStart(2, '0');
+
+      // Hide days logic if undefined or 0 (Vue logic was v-if="countdownParts.days !== undefined")
+      // The Vue Logic strictly checked undefined. Here we just show it as per existing template.
+      // But I'll leave it visible as per the default HTML structure I built.
+    }
+
+    // Initialize
+    renderBanner();
+  </script>
+</body>
+
+</html>

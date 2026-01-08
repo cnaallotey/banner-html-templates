@@ -1,0 +1,31 @@
+
+/* Vue Js Org Vite Press */
+
+html.has-bb-banner {
+  scroll-padding-top: 134px;
+  overflow: auto;
+}
+
+
+#bb-banner {
+  height: 48px !important;
+}
+
+#bb-banner .bb-close{
+  top: 15px !important;
+}
+
+html.has-bb-banner.bb-type-top {
+  margin-top: 48px;
+}
+
+html.has-bb-banner .VPSidebar,
+html.has-bb-banner .VPContentDoc.has-sidebar.has-aside .aside-container {
+  top: 127px;
+}
+
+@media (min-width: 960px) {
+  html.has-bb-banner .VPNav {
+    top: 48px;
+  }
+}

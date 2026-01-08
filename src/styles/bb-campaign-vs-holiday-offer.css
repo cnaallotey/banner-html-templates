@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+#bb-banner.bb-campaign-vs-holiday-offer {
+    background: #0128B4;
+    font-family: 'Inter', sans-serif !important;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core {
+    margin-right: 30px;
+  }
+
+#bb-banner.bb-campaign-vs-holiday-offer:hover .bb-core .bb-button-wrapper .bb-button {
+    background: #ffffff;
+    color: #1F9FFF;
+    transition: background-color 0.5s, color 0.5s; 
+  }
+
+  #bb-banner.bb-campaign-vs-holiday-offer .bb-core, #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan {
+    display: flex;
+    gap: 40px;
+  }
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-logo {
+    width: 201.524px;
+height: 28px;
+    background-image: url('http://vueschool.io/images/banners/assets/CERTIFICATES/logo.svg') !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: relative;
+    margin-right: 50px;
+    display: none;
+    
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-slogan .bb-prelude {
+color: #ffffff;
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-slogan .bb-prelude span {
+    color: #1F9FFF;
+}
+
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container {
+    order: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container {
+    order: 5;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-button-wrapper {
+    order: 4;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-title {
+color: #FFF;
+text-align: center;
+font-size: 16px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-title span {
+   color: #1F9FFF;
+}
+
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+    color: #FFF;
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+ #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-button-wrapper .bb-button {
+    display: flex;
+    height: 36px;
+    padding: 0px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 50px;
+    background: #1F9FFF;
+    color: var(--Background, #ffffff);
+    text-align: center;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-addendum {
+    color: #ffffff;
+font-size: 12px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: 1.8px;
+text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container {
+    order: 4;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+    color: var(--White, var(--White, #FFF));
+    text-align: center;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown {
+    display: flex;
+    padding: 3px 14px;
+    align-items: center;
+    border-radius: 4px;
+background: rgba(31, 159, 255, 0.30);
+color: var(--White, var(--White, #FFF));
+text-align: center;
+font-size: 12px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+letter-spacing: 1.6px;
+}
+
+@media screen and (max-width: 1600px) {
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core, #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan{
+        gap: 40px;
+    }
+
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-prelude{
+        width: 136px;
+        line-height: 110%;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        flex-direction: column;
+        gap: 2px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+   #bb-banner.bb-campaign-vs-holiday-offer .bb-logo {
+    width: 36px;
+height: 36px;
+    background-image: url('http://vueschool.io/images/banners/assets/CERTIFICATES/mark.svg') !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: relative;
+    margin-right: 30px;
+    
+}
+
+/* #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container {
+    max-width: 184px;
+} */
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-title {
+    font-size: 15px;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+    font-size: 13px;
+    
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown {
+        background: transparent;
+        background-color: transparent;
+        padding: 0;
+        font-size: 12px ;
+        color: #1F9FFF;
+    }
+
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-addendum {
+        max-width: 90px;
+        font-size: 10px;
+    }
+
+}
+
+
+@media screen and (max-width: 980px) {
+
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core{
+        flex-direction: column;
+        align-items: center;
+        gap: 1px;
+    }
+ #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan {
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-prelude {
+        font-size: 12px;
+        max-width: fit-content;
+        width: auto;
+        white-space: nowrap;
+    }
+
+    #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-title {
+    font-size: 11px;
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+    font-size: 11px;
+    
+}
+
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer, #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown {
+        font-size: 10px ;
+    }
+
+     #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-button-wrapper {
+        display: none;
+     }
+
+      #bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-countdown-container .bb-addendum {
+        max-width: fit-content;
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+#bb-banner.bb-campaign-vs-holiday-offer .bb-core .bb-slogan .bb-title-container  {
+    max-width: 220px;
+}
+}

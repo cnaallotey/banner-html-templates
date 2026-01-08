@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue {
+    background: var(--Dark-Background, #1E1E20);
+    font-family: 'Inter', sans-serif !important;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue:hover .bb-core .bb-button-wrapper .bb-button {
+    background: #ffffff;
+    transition: background-color 0.5s, color 0.5s; 
+  }
+
+  #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core, #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan {
+    display: flex;
+    gap: 40px;
+  }
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-logo {
+    width: 220.524px;
+height: 40px;
+    background-image: url('http://vueschool.io/images/banners/assets/CERTIFICATES/logo.svg') !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: relative;
+    margin-right: 60px;
+    
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-slogan .bb-prelude {
+    order: 1;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    color: #fff;
+    
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-slogan .bb-prelude span {
+    color: #42B883;
+}
+
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container {
+    order: 3;
+}
+
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container {
+    order: 5;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-button-wrapper {
+    order: 4;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-title {
+    color: var(--Body-Text, #E8E6E6);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+    color: var(--Body-Text, #E8E6E6);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-title span, #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-subtitle span {
+    color: #42B883;
+ }
+
+ #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-button-wrapper .bb-button {
+    display: flex;
+    height: 40px;
+    padding: 0px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #42B883 0%, #42B883 0%, #0EBBD2 47.54%);
+    color: var(--Background, #131620);
+    text-align: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-addendum {
+    color: #42B883;
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: 3.84px;
+text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container {
+    order: 4;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+    color: var(--White, var(--White, #FFF));
+    text-align: center;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown {
+    display: flex;
+    padding: 6px 14px;
+    align-items: center;
+    border-radius: 4px;
+    background: linear-gradient(90deg, rgba(66, 184, 131, 0.20) 0%, rgba(66, 184, 131, 0.20) 0%, rgba(14, 187, 210, 0.20) 47.54%);
+color: var(--White, var(--White, #FFF));
+text-align: center;
+font-size: 18px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+letter-spacing: 1.6px;
+}
+
+@media screen and (min-width: 1550px) {
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container {
+        flex-direction: row;
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container {
+        max-width: 302px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-logo {
+        margin-right: 40px;
+        
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core, #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan {
+        gap: 20px;
+    }
+}
+
+
+@media screen and (max-width: 1280px) {
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-logo {
+        width: 34px;
+    height: 36px;
+        background-image: url('http://vueschool.io/images/banners/assets/CERTIFICATES/mark.svg') !important;
+        margin-right: 40px;
+        
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container {
+        max-width: 282px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-title {
+        font-size: 16px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown {
+        font-size: 14px;
+    }
+}
+
+
+@media screen and (max-width: 870px) {
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core {
+        margin-right: 30px;
+    }
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core, #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan {
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-button-wrapper {
+        display: none;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container {
+        max-width: fit-content;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-title, #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-prelude, #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+        font-size: 11px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        flex-direction: row;
+        gap: 2px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+        font-size: 9px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown {
+        color: white;
+        padding: 0px;
+    text-align: center;
+    leading-trim: both;
+    text-edge: cap;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 16px; /* 145.455% */
+    letter-spacing: 1.1px;
+    background: transparent;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container {
+        gap: 2px;
+    }
+
+    #bb-banner.bb-campaign-vja25-conference-offer-cert-vue .bb-core .bb-countdown-container .bb-addendum {
+        color: #42B883;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 2.6px;
+    text-transform: uppercase;
+    }
+}

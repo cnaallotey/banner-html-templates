@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+#bb-banner.bb-campaign-aidd-workshop-oct {
+   background: linear-gradient(270deg, rgba(6, 251, 255, 0.20) 0%, rgba(255, 180, 40, 0.20) 100%), #0B0B0B;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct:hover .bb-core .bb-button-wrapper .bb-button {
+    transition: background-color 0.5s, color 0.5s; 
+    background: #fff;
+  }
+
+  #bb-banner.bb-campaign-aidd-workshop-oct .bb-core, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan {
+    display: flex;
+    gap: 40px;
+  }
+
+  #bb-banner.bb-campaign-aidd-workshop-oct .bb-core {
+   margin-right: 40px;
+  }
+
+  #bb-banner.bb-campaign-aidd-workshop-oct .bb-logo {
+    width: 89px;
+height: 40px;
+    position: relative;
+    margin-right: 20px;
+    background-image: url('https://staging-banner.bitterbrains.com/images/AIDD/logo.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container {
+    order: 3;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container {
+    order: 5;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-button-wrapper {
+    order: 4;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-prelude {
+color: var(--White, #E5E3D9);
+text-align: center;
+font-family: 'inter', sans-serif !important;
+font-size: 20px;
+font-style: normal;
+font-weight: 900;
+line-height: 100%; /* 20px */
+text-transform: uppercase;
+max-width: 165px;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-prelude span {
+    background: linear-gradient(90deg, rgba(6, 251, 255, 0.98) 24.89%, #FFB428 76.55%);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-title {
+    color: var(--White, #E5E3D9);
+    text-align: center;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 90%; /* 18px */
+    text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-title span {
+    background: var(--Gradient, linear-gradient(90deg, rgba(6, 251, 255, 0.98) 0%, #FFB428 100%));
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+    color: var(--White, #E5E3D9);
+text-align: center;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-subtitle b {
+    color: var(--Orange, #FFB428);
+font-weight: 700;
+}
+
+
+
+ #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-button-wrapper .bb-button {
+color: var(--Dark, #0B0B0B);
+leading-trim: both;
+text-edge: cap;
+font-family: 'inter', sans-serif !important;
+font-size: 13px;
+font-style: normal;
+font-weight: 700;
+line-height: 140%; /* 21px */
+letter-spacing: 1.5px;
+text-transform: uppercase;
+display: flex;
+padding: 10px 20px;
+justify-content: center;
+align-items: center;
+gap: 8px;
+border-radius: 8px;
+border: 1px solid rgba(72, 255, 170, 0.00);
+background: var(--Orange, #FFB428);
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-addendum {
+    color: var(--White, #E5E3D9);
+text-align: center;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container {
+    order: 4;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+    color: var(--White, #E5E3D9);
+text-align: center;
+font-family: 'JetBrains Mono', monospace !important;
+font-size: 12px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: 1.2px;
+text-transform: uppercase;
+}
+
+#bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown {
+    display: flex;
+padding: 8px 10px;
+align-items: center;
+gap: 2px;
+border-radius: 4px;
+background: rgba(255, 180, 40, 0.20);
+color: var(--Orange, #FFB428);
+text-align: center;
+leading-trim: both;
+text-edge: cap;
+font-family: "JetBrains Mono", monospace !important;
+font-size: 19px;
+font-style: normal;
+font-weight: 800;
+line-height: normal;
+letter-spacing: 1.9px;
+}
+
+
+@media screen and (min-width: 1280px) {
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core {
+        gap: 50px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        flex-direction: row;
+        gap: 8px;
+    }
+}
+
+@media screen and (max-width: 1600px) {
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-prelude {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core {
+        gap: 30px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-title, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+        font-size: 16px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-addendum {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-prelude {
+        max-width: 149px;
+        font-size: 18px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container {
+        gap: 20px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-title {
+        max-width: 90px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+        max-width: 220px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-title, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+        font-size: 14px;
+    }
+
+    
+
+     #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown {
+        background: transparent;
+        padding: 0px 0px;
+        font-size: 14px;
+        height: auto;
+    }
+    
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-addendum {
+        font-size: 14px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core {
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-button-wrapper {
+        display: none;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown-wrapper {
+        gap: 4px;
+        flex-direction: row;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown-footer {
+        font-size: 9px;
+    }
+
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-countdown-wrapper .bb-countdown {
+        font-size: 10px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container {
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-title, #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-title-container .bb-subtitle {
+        font-size: 11px;
+        max-width: 200px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-slogan .bb-prelude {
+        font-size: 10px;
+        max-width: 51px;
+        position: absolute;
+        left: -60px;
+        top: 10px;
+
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-logo {
+        width: 66.667px;
+height: 30px;
+aspect-ratio: 66.67/30.00;
+margin-right: 30px;
+    }
+
+    #bb-banner.bb-campaign-aidd-workshop-oct .bb-core .bb-countdown-container .bb-addendum {
+        font-size: 10px;
+        color: #FFB428;
+    }
+}
